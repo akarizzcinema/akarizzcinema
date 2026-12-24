@@ -3,18 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Akarizz — Free Telegram Channels</title>
+  <title>Akarizz — Merry Christmas 🎄</title>
   <meta name="description" content="Akarizz ဇာတ်ကား၊ ဇာတ်လမ်းတွဲ၊ Anime နှင့် ကြည့်နည်းရှာနည်း Telegram Free Channel လင့်ခ်များ" />
   <style>
     :root {
-      --bg-1: #0d0718;
-      --bg-2: #1c0d2e;
-      --card: rgba(255, 255, 255, 0.06);
-      --card-border: rgba(244, 196, 48, 0.22);
+      --bg-1: #061712;
+      --bg-2: #0f2c22;
+      --bg-3: #220b12;
+      --card: rgba(255, 255, 255, 0.065);
+      --card-border: rgba(244, 196, 48, 0.24);
       --gold: #f4c430;
       --gold-soft: rgba(244, 196, 48, 0.14);
-      --text: #f8f5ff;
-      --muted: #bfb4d4;
+      --red: #d92d3a;
+      --red-deep: #9f1224;
+      --snow: #f8fafc;
+      --text: #f8fafc;
+      --muted: #c7d9d2;
       --success: #22c55e;
     }
 
@@ -30,16 +34,77 @@
       font-family: -apple-system, BlinkMacSystemFont, "Pyidaungsu", "Noto Sans Myanmar", "Segoe UI", Roboto, sans-serif;
       color: var(--text);
       background:
-        radial-gradient(circle at 20% 0%, rgba(244, 196, 48, 0.16), transparent 42%),
-        radial-gradient(circle at 85% 20%, rgba(139, 92, 246, 0.22), transparent 45%),
-        linear-gradient(160deg, var(--bg-1) 0%, var(--bg-2) 100%);
+        radial-gradient(circle at 15% 5%, rgba(217, 45, 58, 0.26), transparent 40%),
+        radial-gradient(circle at 88% 12%, rgba(244, 196, 48, 0.18), transparent 42%),
+        radial-gradient(circle at 50% 85%, rgba(22, 101, 52, 0.35), transparent 50%),
+        linear-gradient(165deg, var(--bg-1) 0%, var(--bg-2) 55%, var(--bg-3) 100%);
       display: flex;
       justify-content: center;
-      padding: 24px 16px 96px;
+      padding: 28px 16px 96px;
       line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    /* Top Christmas String Lights */
+    .lights-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 18px;
+      display: flex;
+      justify-content: space-around;
+      align-items: flex-start;
+      padding: 0 6px;
+      border-top: 2px solid rgba(255, 255, 255, 0.16);
+      pointer-events: none;
+      z-index: 3;
+    }
+    .bulb {
+      width: 8px;
+      height: 11px;
+      border-radius: 50% 50% 60% 60%;
+      margin-top: 1px;
+      animation: twinkle 1.8s ease-in-out infinite alternate;
+    }
+    .bulb.red { background: #ff4d5a; box-shadow: 0 0 10px #ff4d5a; }
+    .bulb.gold { background: #ffd166; box-shadow: 0 0 10px #ffd166; }
+    .bulb.green { background: #34d399; box-shadow: 0 0 10px #34d399; }
+    .bulb.ice { background: #e0f2fe; box-shadow: 0 0 10px #bae6fd; }
+
+    @keyframes twinkle {
+      0% { opacity: 0.45; transform: scale(0.92); }
+      100% { opacity: 1; transform: scale(1.08); }
+    }
+
+    /* Lightweight Falling Snow Overlay */
+    .snow-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+    .flake {
+      position: absolute;
+      top: -24px;
+      color: rgba(255, 255, 255, 0.85);
+      user-select: none;
+      will-change: transform;
+      animation: snowfall linear infinite;
+    }
+    @keyframes snowfall {
+      0% {
+        transform: translate3d(0, -10px, 0) rotate(0deg);
+      }
+      100% {
+        transform: translate3d(var(--drift, 24px), 108vh, 0) rotate(360deg);
+      }
     }
 
     .container {
+      position: relative;
+      z-index: 2;
       width: 100%;
       max-width: 440px;
     }
@@ -49,18 +114,41 @@
       text-align: center;
       margin-bottom: 20px;
     }
-    .avatar {
-      width: 88px;
-      height: 88px;
+    .holiday-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      color: #fff;
+      background: linear-gradient(135deg, rgba(217, 45, 58, 0.85), rgba(159, 18, 36, 0.85));
+      border: 1px solid rgba(244, 196, 48, 0.65);
+      padding: 4px 14px;
+      border-radius: 999px;
+      box-shadow: 0 4px 16px rgba(217, 45, 58, 0.3);
+    }
+
+    .avatar-wrap {
+      position: relative;
+      width: 90px;
+      height: 90px;
       margin: 0 auto 12px;
+    }
+    .avatar {
+      width: 90px;
+      height: 90px;
       border-radius: 50%;
       border: 2.5px solid var(--gold);
-      background: radial-gradient(circle at 30% 30%, #2d1452, #120822);
+      background: radial-gradient(circle at 30% 30%, #244e3f, #091d16);
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 38px;
-      box-shadow: 0 8px 28px rgba(244, 196, 48, 0.22);
+      box-shadow:
+        0 0 0 4px rgba(217, 45, 58, 0.35),
+        0 8px 28px rgba(244, 196, 48, 0.25);
       overflow: hidden;
     }
     .avatar img {
@@ -68,6 +156,16 @@
       height: 100%;
       object-fit: cover;
     }
+    .avatar-badge {
+      position: absolute;
+      top: -6px;
+      right: -8px;
+      font-size: 26px;
+      transform: rotate(14deg);
+      filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.45));
+      pointer-events: none;
+    }
+
     .brand-name {
       font-size: 22px;
       font-weight: 800;
@@ -86,9 +184,9 @@
       margin-top: 8px;
       font-size: 12.5px;
       font-weight: 700;
-      color: #fde68a;
+      color: #fef08a;
       background: rgba(244, 196, 48, 0.14);
-      border: 1px solid rgba(244, 196, 48, 0.45);
+      border: 1px solid rgba(244, 196, 48, 0.5);
       padding: 4px 12px;
       border-radius: 999px;
     }
@@ -97,13 +195,15 @@
     .bio {
       margin-top: 14px;
       padding: 12px 14px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(244, 196, 48, 0.22);
+      background: rgba(9, 29, 22, 0.72);
+      border: 1px solid rgba(244, 196, 48, 0.28);
       border-radius: 14px;
       font-size: 13px;
-      color: #e6ddf7;
+      color: #edf5f1;
       text-align: left;
       line-height: 1.65;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
     }
     .bio strong {
       color: var(--gold);
@@ -116,18 +216,29 @@
       gap: 12px;
     }
     .card {
-      background: var(--card);
+      position: relative;
+      background: rgba(11, 34, 26, 0.76);
       border: 1px solid var(--card-border);
       border-radius: 16px;
       padding: 14px;
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
       transition: transform 0.15s ease, border-color 0.2s ease;
     }
     .card.featured {
-      background: linear-gradient(135deg, rgba(244, 196, 48, 0.16), rgba(139, 92, 246, 0.12));
-      border-color: rgba(244, 196, 48, 0.6);
-      box-shadow: 0 6px 22px rgba(244, 196, 48, 0.12);
+      background: linear-gradient(135deg, rgba(185, 28, 44, 0.32), rgba(244, 196, 48, 0.16), rgba(15, 44, 34, 0.85));
+      border: 1.5px solid rgba(244, 196, 48, 0.72);
+      box-shadow: 0 8px 26px rgba(217, 45, 58, 0.22), 0 0 18px rgba(244, 196, 48, 0.12);
+    }
+    .card.featured::after {
+      content: "❄️";
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      font-size: 14px;
+      opacity: 0.75;
+      pointer-events: none;
     }
 
     .card-top {
@@ -140,13 +251,17 @@
       width: 44px;
       height: 44px;
       border-radius: 12px;
-      background: var(--gold-soft);
-      border: 1px solid rgba(244, 196, 48, 0.28);
+      background: rgba(244, 196, 48, 0.14);
+      border: 1px solid rgba(244, 196, 48, 0.34);
       display: flex;
       align-items: center;
       justify-content: center;
       font-size: 21px;
       flex-shrink: 0;
+    }
+    .card.featured .icon-box {
+      background: rgba(217, 45, 58, 0.28);
+      border-color: rgba(244, 196, 48, 0.55);
     }
     .card-info {
       flex: 1;
@@ -157,6 +272,7 @@
       align-items: center;
       gap: 6px;
       flex-wrap: wrap;
+      padding-right: 16px;
     }
     .card-title {
       font-size: 15.5px;
@@ -169,15 +285,17 @@
       padding: 2px 7px;
       border-radius: 999px;
       background: var(--gold);
-      color: #1a0d2e;
+      color: #16241c;
     }
     .badge.adult {
       background: #dc2626;
       color: #fff;
+      border: 1px solid rgba(254, 202, 202, 0.45);
     }
     .badge.guide {
-      background: rgba(139, 92, 246, 0.35);
-      color: #ede9fe;
+      background: rgba(56, 189, 248, 0.2);
+      color: #e0f2fe;
+      border: 1px solid rgba(186, 230, 253, 0.4);
     }
     .card-sub {
       font-size: 12.5px;
@@ -197,8 +315,8 @@
       display: inline-block;
       font-size: 12px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      color: var(--gold);
-      background: rgba(244, 196, 48, 0.1);
+      color: #fde68a;
+      background: rgba(244, 196, 48, 0.12);
       padding: 2px 7px;
       border-radius: 6px;
     }
@@ -209,8 +327,8 @@
       font-size: 11.5px;
       font-weight: 700;
       color: #bbf7d0;
-      background: rgba(34, 197, 94, 0.14);
-      border: 1px solid rgba(34, 197, 94, 0.35);
+      background: rgba(34, 197, 94, 0.16);
+      border: 1px solid rgba(34, 197, 94, 0.4);
       padding: 2px 8px;
       border-radius: 6px;
     }
@@ -240,17 +358,25 @@
       transform: scale(0.97);
     }
     .btn-open {
+      background: linear-gradient(135deg, var(--red), var(--red-deep));
+      color: #fff;
+      border: 1px solid rgba(254, 202, 202, 0.28);
+      box-shadow: 0 4px 12px rgba(217, 45, 58, 0.28);
+    }
+    .card.featured .btn-open {
       background: linear-gradient(135deg, #f4c430, #e5a916);
-      color: #160a26;
+      color: #1a1205;
+      border: none;
+      box-shadow: 0 4px 14px rgba(244, 196, 48, 0.3);
     }
     .btn-copy {
       background: rgba(255, 255, 255, 0.1);
       color: #fff;
-      border: 1px solid rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.2);
       min-width: 96px;
     }
     .btn-copy.copied {
-      background: rgba(34, 197, 94, 0.22);
+      background: rgba(34, 197, 94, 0.24);
       border-color: var(--success);
       color: #bbf7d0;
     }
@@ -258,8 +384,8 @@
     /* Help Box */
     .help-box {
       margin-top: 20px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.1);
+      background: rgba(9, 29, 22, 0.7);
+      border: 1px solid rgba(244, 196, 48, 0.2);
       border-radius: 14px;
       padding: 14px;
       font-size: 12.5px;
@@ -281,7 +407,7 @@
       text-align: center;
       margin-top: 20px;
       font-size: 12px;
-      color: rgba(191, 180, 212, 0.6);
+      color: rgba(214, 232, 225, 0.7);
     }
 
     /* Toast Notification (Positioned above Netlify badge) */
@@ -290,7 +416,7 @@
       left: 50%;
       bottom: calc(84px + env(safe-area-inset-bottom, 0px));
       transform: translateX(-50%) translateY(20px);
-      background: #171026;
+      background: #0d241c;
       color: #fff;
       border: 1px solid var(--gold);
       padding: 10px 16px;
@@ -310,12 +436,29 @@
       transform: translateX(-50%) translateY(0);
       opacity: 1;
     }
+
+    @media (prefers-reduced-motion: reduce) {
+      .snow-layer,
+      .bulb {
+        animation: none;
+      }
+      .snow-layer {
+        display: none;
+      }
+    }
   </style>
 </head>
 <body>
+  <div id="lightsBar" class="lights-bar" aria-hidden="true"></div>
+  <div id="snowLayer" class="snow-layer" aria-hidden="true"></div>
+
   <main class="container">
     <header class="profile">
-      <div id="avatarBox" class="avatar">🎬</div>
+      <div id="holidayPill" class="holiday-pill" style="display: none;"></div>
+      <div class="avatar-wrap">
+        <div id="avatarBox" class="avatar">🎬</div>
+        <span id="avatarBadge" class="avatar-badge" aria-hidden="true">🎅</span>
+      </div>
       <h1 id="brandName" class="brand-name"></h1>
       <div id="totalBadge" class="total-badge" style="display: none;"></div>
       <p id="brandBio" class="bio"></p>
@@ -324,7 +467,7 @@
     <section id="linkList" class="links"></section>
 
     <section class="help-box">
-      <h3>💡 Telegram ဝင်နည်း</h3>
+      <h3>🎁 VPN မဖွင့်ဘဲ Telegram ဝင်နည်း</h3>
       <ol>
         <li><strong>✈️ Telegram ဖွင့်ရန်</strong> ခလုတ်ကို နှိပ်ပါ (Telegram App တိုက်ရိုက်ပွင့်ပါမည်)။</li>
         <li>တကယ်လို့ ဖုန်း Browser က မဖွင့်ပေးရင် <strong>📋 Copy</strong> ကို နှိပ်ပါ။</li>
@@ -342,6 +485,7 @@
     // ⚙️ CONFIG — စာသား၊ Followers အရေအတွက်၊ Username ပြင်ချင်ရင် ဒီနေရာပဲ ပြင်ပါ
     // =========================================================================
     const CONFIG = {
+      holidayBanner: "🎄 Merry Christmas & Happy New Year 2026 ✨",
       brandTitle: "ဧကရာဇ်",
       brandHighlight: "အဆင့်မြင့်ရုပ်ရှင်ရုံ",
       // မပြချင်ရင် "" ထားနိုင်သည်
@@ -349,7 +493,7 @@
       bio: 'ဇာတ်ကားများကို Telegram ကနေ တဆင့် ကြည့်နိုင်ပါတယ်။ <strong>Telegram ဖွင့်ရန်</strong> ခလုတ်နှိပ်မရပါက ညာဘက်အပေါ် <strong>အစက်သုံးစက် (•••) ➔ Open in Browser</strong> နှိပ်ပြီး ဖွင့်လို့ရသလို၊ ဘေးက <strong>Copy</strong> ခလုတ်ကို နှိပ်ပြီး Telegram မှာ တိုက်ရိုက်ရှာကြည့်နိုင်ပါတယ်။ Telegram Bot နဲ့ မကြည့်တတ်ပါက <strong>ကြည့်နည်း ရှာနည်း ချနယ်</strong>မှာ ဝင်ရောက်လေ့လာလို့ ရပါတယ်။',
       // Logo ပုံထည့်ချင်ရင် Repo / ZIP ထဲ logo.jpg ထည့်ပြီး "./logo.jpg" လို့ ရေးပါ
       logoUrl: "",
-      footer: "© Akarizz • Official Channels",
+      footer: "🎄 © Akarizz • Official  ❄️",
       links: [
         {
           icon: "📖",
@@ -359,7 +503,7 @@
           subtitle: "ဇာတ်ကားရှာနည်းနှင့် ကြည့်ရှုနည်း လမ်းညွှန်",
           username: "akarizzcinema",
           followers: "",
-          featured: false
+          featured: true
         },
         {
           icon: "🎬",
@@ -405,7 +549,40 @@
     };
     // =========================================================================
 
-    // Header, Total Followers Badge & Logo ဖြည့်သွင်းခြင်း
+    // Christmas String Lights & Lightweight Snowflakes
+    (function buildChristmasDecor() {
+      const lightsBar = document.getElementById("lightsBar");
+      const colors = ["red", "gold", "green", "ice"];
+      for (let i = 0; i < 12; i++) {
+        const bulb = document.createElement("span");
+        bulb.className = `bulb ${colors[i % colors.length]}`;
+        bulb.style.animationDelay = `${(i * 0.22).toFixed(2)}s`;
+        lightsBar.appendChild(bulb);
+      }
+
+      const snowLayer = document.getElementById("snowLayer");
+      const glyphs = ["❄", "❅", "•", "•"];
+      for (let i = 0; i < 22; i++) {
+        const flake = document.createElement("span");
+        flake.className = "flake";
+        flake.textContent = glyphs[i % glyphs.length];
+        flake.style.left = `${(Math.random() * 100).toFixed(1)}%`;
+        flake.style.fontSize = `${(9 + Math.random() * 9).toFixed(1)}px`;
+        flake.style.opacity = `${(0.35 + Math.random() * 0.5).toFixed(2)}`;
+        flake.style.animationDuration = `${(8 + Math.random() * 9).toFixed(1)}s`;
+        flake.style.animationDelay = `${(-Math.random() * 14).toFixed(1)}s`;
+        flake.style.setProperty("--drift", `${(-28 + Math.random() * 56).toFixed(0)}px`);
+        snowLayer.appendChild(flake);
+      }
+    })();
+
+    // Holiday Banner, Header, Total Followers Badge & Logo ဖြည့်သွင်းခြင်း
+    const holidayPill = document.getElementById("holidayPill");
+    if (CONFIG.holidayBanner) {
+      holidayPill.textContent = CONFIG.holidayBanner;
+      holidayPill.style.display = "inline-flex";
+    }
+
     const avatarBox = document.getElementById("avatarBox");
     if (CONFIG.logoUrl) {
       avatarBox.innerHTML = `<img src="${CONFIG.logoUrl}" alt="Logo" />`;
