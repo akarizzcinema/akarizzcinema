@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>ဧကရာဇ် အဆင့်မြင့်ရုပ်ရှင်ရုံ — Merry Christmas 🎄</title>
   <meta name="description" content="Akarizz ဇာတ်ကား၊ ဇာတ်လမ်းတွဲ၊ Anime နှင့် ကြည့်နည်းရှာနည်း Telegram Free Channel လင့်ခ်များ" />
+  <!-- HTTPS Myanmar Web Font (Noto Sans Myanmar) — safe inside TikTok WebView & GitHub Pages -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <style>
     :root {
       --bg-1: #061712;
@@ -31,7 +35,7 @@
     body {
       min-height: 100vh;
       min-height: 100dvh;
-      font-family: -apple-system, BlinkMacSystemFont, "Pyidaungsu", "Noto Sans Myanmar", "Segoe UI", Roboto, sans-serif;
+      font-family: "Noto Sans Myanmar", "Padauk", "Pyidaungsu", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       color: var(--text);
       background:
         radial-gradient(circle at 15% 5%, rgba(217, 45, 58, 0.26), transparent 40%),
@@ -40,8 +44,8 @@
         linear-gradient(165deg, var(--bg-1) 0%, var(--bg-2) 55%, var(--bg-3) 100%);
       display: flex;
       justify-content: center;
-      padding: 18px 12px calc(14px + env(safe-area-inset-bottom, 0px));
-      line-height: 1.4;
+      padding: 14px 11px calc(12px + env(safe-area-inset-bottom, 0px));
+      line-height: 1.35;
       overflow-x: hidden;
     }
 
@@ -51,7 +55,7 @@
       top: 0;
       left: 0;
       width: 100%;
-      height: 12px;
+      height: 11px;
       display: flex;
       justify-content: space-around;
       align-items: flex-start;
@@ -61,8 +65,8 @@
       z-index: 3;
     }
     .bulb {
-      width: 6px;
-      height: 8px;
+      width: 5.5px;
+      height: 7.5px;
       border-radius: 50% 50% 60% 60%;
       margin-top: 1px;
       animation: twinkle 1.8s ease-in-out infinite alternate;
@@ -102,36 +106,36 @@
       position: relative;
       z-index: 2;
       width: 100%;
-      max-width: 450px;
+      max-width: 440px;
     }
 
-    /* Profile Header (Default: Spacious for Large Phones 6.6"-6.8"+) */
+    /* Clean Compact Profile Header */
     .profile {
       display: flex;
       align-items: center;
-      gap: 11px;
-      margin-bottom: 10px;
+      gap: 10px;
+      margin-bottom: 8px;
       padding: 0 2px;
     }
     .avatar-wrap {
       position: relative;
-      width: 52px;
-      height: 52px;
+      width: 46px;
+      height: 46px;
       flex-shrink: 0;
     }
     .avatar {
-      width: 52px;
-      height: 52px;
+      width: 46px;
+      height: 46px;
       border-radius: 50%;
       border: 2px solid var(--gold);
       background: radial-gradient(circle at 30% 30%, #244e3f, #091d16);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 24px;
+      font-size: 21px;
       box-shadow:
-        0 0 0 2.5px rgba(217, 45, 58, 0.42),
-        0 4px 14px rgba(244, 196, 48, 0.24);
+        0 0 0 2px rgba(217, 45, 58, 0.42),
+        0 4px 12px rgba(244, 196, 48, 0.22);
       overflow: hidden;
     }
     .avatar img {
@@ -141,9 +145,9 @@
     }
     .avatar-badge {
       position: absolute;
-      top: -6px;
-      right: -6px;
-      font-size: 16px;
+      top: -5px;
+      right: -5px;
+      font-size: 14px;
       transform: rotate(14deg);
       filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.45));
       pointer-events: none;
@@ -154,9 +158,9 @@
       min-width: 0;
     }
     .brand-name {
-      font-size: 16.5px;
+      font-size: 14.5px;
       font-weight: 800;
-      line-height: 1.3;
+      line-height: 1.35;
       color: #fff;
       white-space: nowrap;
       overflow: hidden;
@@ -171,18 +175,18 @@
       align-items: center;
       gap: 5px;
       flex-wrap: wrap;
-      margin-top: 4px;
+      margin-top: 3px;
     }
     .holiday-pill {
       display: inline-flex;
       align-items: center;
       gap: 3px;
-      font-size: 10.5px;
+      font-size: 9.5px;
       font-weight: 700;
       color: #fff;
       background: linear-gradient(135deg, rgba(217, 45, 58, 0.92), rgba(159, 18, 36, 0.92));
       border: 1px solid rgba(244, 196, 48, 0.62);
-      padding: 2px 8px;
+      padding: 1.5px 7px;
       border-radius: 999px;
       white-space: nowrap;
     }
@@ -190,22 +194,22 @@
       display: inline-flex;
       align-items: center;
       gap: 3px;
-      font-size: 10.5px;
+      font-size: 9.5px;
       font-weight: 700;
       color: #fef08a;
       background: rgba(244, 196, 48, 0.14);
       border: 1px solid rgba(244, 196, 48, 0.48);
-      padding: 2px 8px;
+      padding: 1.5px 7px;
       border-radius: 999px;
       white-space: nowrap;
     }
 
     /* Collapsible Bio & Help Tip */
     .guide-toggle {
-      margin-bottom: 10px;
+      margin-bottom: 8px;
       background: rgba(9, 29, 22, 0.8);
       border: 1px solid rgba(244, 196, 48, 0.32);
-      border-radius: 12px;
+      border-radius: 11px;
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       overflow: hidden;
@@ -215,9 +219,9 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
-      padding: 7px 11px;
-      font-size: 12px;
+      gap: 6px;
+      padding: 5.5px 10px;
+      font-size: 11px;
       font-weight: 600;
       color: #fde68a;
       cursor: pointer;
@@ -227,7 +231,7 @@
       display: none;
     }
     .guide-arrow {
-      font-size: 12px;
+      font-size: 11px;
       color: var(--gold);
       transition: transform 0.2s ease;
       flex-shrink: 0;
@@ -236,9 +240,9 @@
       transform: rotate(180deg);
     }
     .guide-content {
-      padding: 8px 12px 11px;
+      padding: 8px 11px 10px;
       border-top: 1px solid rgba(244, 196, 48, 0.2);
-      font-size: 12px;
+      font-size: 11.5px;
       color: #e6f0ec;
       line-height: 1.55;
     }
@@ -246,45 +250,45 @@
       color: var(--gold);
     }
     .guide-content h3 {
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--gold);
-      margin: 8px 0 4px;
+      margin: 7px 0 3px;
     }
     .guide-content ol {
-      padding-left: 18px;
+      padding-left: 17px;
       color: var(--muted);
     }
     .guide-content li {
       margin-bottom: 3px;
     }
 
-    /* Expanded, Comfortable Link Cards */
+    /* Link Cards (Clean, Smaller Myanmar Font — No JS Auto-Scale) */
     .links {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: 6.5px;
     }
     .card {
       position: relative;
       background: var(--card);
       border: 1px solid var(--card-border);
-      border-radius: 13px;
-      padding: 8.5px 11px;
+      border-radius: 12px;
+      padding: 7px 10px;
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.24);
+      box-shadow: 0 4px 13px rgba(0, 0, 0, 0.24);
     }
     .card.featured {
       background: linear-gradient(135deg, rgba(185, 28, 44, 0.35), rgba(244, 196, 48, 0.16), rgba(15, 44, 34, 0.9));
       border: 1.5px solid rgba(244, 196, 48, 0.74);
-      box-shadow: 0 6px 18px rgba(217, 45, 58, 0.22), 0 0 12px rgba(244, 196, 48, 0.12);
+      box-shadow: 0 6px 16px rgba(217, 45, 58, 0.22), 0 0 12px rgba(244, 196, 48, 0.12);
     }
     .card.featured::after {
       content: "❄️";
       position: absolute;
-      top: 7px;
-      right: 9px;
-      font-size: 11px;
+      top: 6px;
+      right: 8px;
+      font-size: 10.5px;
       opacity: 0.76;
       pointer-events: none;
     }
@@ -292,19 +296,19 @@
     .card-top {
       display: flex;
       align-items: center;
-      gap: 10px;
-      margin-bottom: 6.5px;
+      gap: 9px;
+      margin-bottom: 5px;
     }
     .icon-box {
-      width: 36px;
-      height: 36px;
-      border-radius: 9px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
       background: var(--gold-soft);
       border: 1px solid rgba(244, 196, 48, 0.36);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 17px;
+      font-size: 15.5px;
       flex-shrink: 0;
     }
     .card.featured .icon-box {
@@ -318,23 +322,23 @@
     .card-title-row {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
       flex-wrap: nowrap;
       padding-right: 16px;
     }
     .card-title {
-      font-size: 14.5px;
+      font-size: 12.8px;
       font-weight: 700;
-      line-height: 1.3;
+      line-height: 1.35;
       color: #fff;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
     .badge {
-      font-size: 9.5px;
+      font-size: 9px;
       font-weight: 700;
-      padding: 1.5px 6px;
+      padding: 1px 5.5px;
       border-radius: 999px;
       background: var(--gold);
       color: #16241c;
@@ -352,7 +356,7 @@
     }
     .card-sub {
       display: none;
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--muted);
       margin-top: 2px;
     }
@@ -361,51 +365,51 @@
     .meta-row {
       display: flex;
       align-items: center;
-      gap: 5px;
+      gap: 4.5px;
       flex-wrap: nowrap;
-      margin-top: 2.5px;
+      margin-top: 2px;
       overflow: hidden;
     }
     .handle-tag {
       display: inline-block;
-      font-size: 11px;
+      font-size: 10px;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       color: #fde68a;
       background: rgba(244, 196, 48, 0.13);
-      padding: 1px 6px;
-      border-radius: 5px;
+      padding: 0.5px 5.5px;
+      border-radius: 4.5px;
       white-space: nowrap;
     }
     .followers-tag {
       display: inline-flex;
       align-items: center;
-      gap: 2.5px;
-      font-size: 10.5px;
+      gap: 2px;
+      font-size: 9.5px;
       font-weight: 700;
       color: #bbf7d0;
       background: rgba(34, 197, 94, 0.16);
       border: 1px solid rgba(34, 197, 94, 0.4);
-      padding: 1px 6px;
-      border-radius: 5px;
+      padding: 0.5px 5.5px;
+      border-radius: 4.5px;
       white-space: nowrap;
     }
 
     /* Action Buttons */
     .actions {
       display: grid;
-      grid-template-columns: 1fr 86px;
-      gap: 7px;
+      grid-template-columns: 1fr 80px;
+      gap: 6px;
     }
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 5px;
-      border-radius: 9px;
-      font-size: 12.5px;
+      gap: 4.5px;
+      border-radius: 8.5px;
+      font-size: 11.5px;
       font-weight: 700;
       line-height: 1.25;
-      padding: 7.5px 10px;
+      padding: 6.5px 9px;
       text-decoration: none;
       cursor: pointer;
       border: none;
@@ -439,21 +443,21 @@
 
     /* Advertising Banner Slot ("Your Ads Here / ဒီနေရာမှာ ကြော်ငြာပါ") */
     .ad-slot {
-      margin-top: 10px;
+      margin-top: 8px;
     }
     .ad-banner {
       position: relative;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
       text-decoration: none;
       color: var(--text);
-      padding: 10px 12px;
-      border-radius: 13px;
+      padding: 8px 10px;
+      border-radius: 12px;
       border: 1.5px dashed rgba(244, 196, 48, 0.72);
       background: linear-gradient(135deg, rgba(244, 196, 48, 0.15), rgba(11, 34, 26, 0.9), rgba(217, 45, 58, 0.2));
-      box-shadow: 0 5px 16px rgba(0, 0, 0, 0.26);
+      box-shadow: 0 5px 14px rgba(0, 0, 0, 0.26);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       transition: transform 0.12s ease, border-color 0.2s ease;
@@ -464,20 +468,20 @@
     .ad-left {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       min-width: 0;
       flex: 1;
     }
     .ad-icon {
-      width: 36px;
-      height: 36px;
-      border-radius: 9px;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
       background: rgba(244, 196, 48, 0.18);
       border: 1px solid rgba(244, 196, 48, 0.48);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 17px;
+      font-size: 15.5px;
       flex-shrink: 0;
     }
     .ad-text {
@@ -487,20 +491,20 @@
     .ad-title-row {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
     }
     .ad-tag {
-      font-size: 9px;
+      font-size: 8.5px;
       font-weight: 800;
       letter-spacing: 0.4px;
-      padding: 1.5px 5.5px;
+      padding: 1px 5px;
       border-radius: 4px;
       background: var(--gold);
       color: #16241c;
       flex-shrink: 0;
     }
     .ad-en {
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 800;
       color: #fef08a;
       white-space: nowrap;
@@ -508,21 +512,21 @@
       text-overflow: ellipsis;
     }
     .ad-mm {
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 600;
       color: #f1f5f9;
-      margin-top: 2px;
+      margin-top: 1.5px;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
     .ad-cta {
-      font-size: 11.5px;
+      font-size: 10.5px;
       font-weight: 700;
       color: #1a1205;
       background: linear-gradient(135deg, #f4c430, #e5a916);
-      padding: 7px 10px;
-      border-radius: 9px;
+      padding: 6px 8.5px;
+      border-radius: 8px;
       white-space: nowrap;
       flex-shrink: 0;
     }
@@ -536,16 +540,16 @@
     .ad-banner.image-mode img {
       display: block;
       width: 100%;
-      max-height: 88px;
+      max-height: 78px;
       object-fit: cover;
     }
     .ad-image-badge {
       position: absolute;
-      top: 6px;
-      right: 7px;
-      font-size: 9px;
+      top: 5px;
+      right: 6px;
+      font-size: 8.5px;
       font-weight: 800;
-      padding: 1.5px 6px;
+      padding: 1px 5.5px;
       border-radius: 4px;
       background: rgba(0, 0, 0, 0.68);
       color: #fef08a;
@@ -554,181 +558,23 @@
 
     .footer {
       text-align: center;
-      margin-top: 10px;
-      font-size: 11px;
+      margin-top: 8px;
+      font-size: 10px;
       color: rgba(214, 232, 225, 0.7);
     }
 
-    /* =========================================================================
-       📱 AUTO-SCALE RESPONSIVE TIERS (Medium 6.1" -> Small -> Tiny / Narrow)
-       Large phones (>745px WebView height) stay untouched & spacious above.
-       ========================================================================= */
-
-    /* Tier 1: Medium phones (6.1" iPhone / mid Android in TikTok WebView ~655-745px) */
-    @media (max-height: 745px) and (max-width: 559px) {
-      body { padding: 13px 10px calc(8px + env(safe-area-inset-bottom, 0px)); }
-      .lights-bar { height: 10px; }
-      .bulb { width: 5px; height: 7px; }
-      .profile { margin-bottom: 7px; gap: 9px; }
-      .avatar-wrap, .avatar { width: 44px; height: 44px; }
-      .avatar-badge { font-size: 14px; top: -5px; right: -5px; }
-      .brand-name { font-size: 15px; }
-      .header-pills { margin-top: 2px; gap: 4px; }
-      .holiday-pill, .total-badge { font-size: 9.5px; padding: 1.5px 6.5px; }
-      .guide-toggle { margin-bottom: 7px; border-radius: 10px; }
-      .guide-toggle summary { padding: 5px 9px; font-size: 11px; }
-      .links { gap: 6px; }
-      .card { padding: 6.5px 9px; border-radius: 11px; }
-      .card.featured::after { top: 5px; right: 7px; font-size: 10px; }
-      .card-top { margin-bottom: 4.5px; gap: 8px; }
-      .icon-box { width: 32px; height: 32px; font-size: 15px; border-radius: 8px; }
-      .card-title { font-size: 13.5px; }
-      .badge { font-size: 9px; padding: 1px 5px; }
-      .meta-row { margin-top: 1.5px; gap: 4px; }
-      .handle-tag { font-size: 10px; padding: 0.5px 5px; }
-      .followers-tag { font-size: 9.5px; padding: 0.5px 5px; }
-      .actions { grid-template-columns: 1fr 80px; gap: 6px; }
-      .btn { padding: 6px 8px; font-size: 12px; border-radius: 8px; }
-      .ad-slot { margin-top: 7px; }
-      .ad-banner { padding: 7.5px 10px; border-radius: 11px; gap: 8px; }
-      .ad-left { gap: 8px; }
-      .ad-icon { width: 32px; height: 32px; font-size: 15px; border-radius: 8px; }
-      .ad-en { font-size: 13px; }
-      .ad-mm { font-size: 11px; margin-top: 1px; }
-      .ad-cta { font-size: 10.5px; padding: 5.5px 8px; border-radius: 8px; }
-      .ad-banner.image-mode img { max-height: 70px; }
-      .footer { margin-top: 6px; font-size: 10px; }
-    }
-
-    /* Tier 2: Small phones (~585-655px WebView height) */
-    @media (max-height: 655px) and (max-width: 559px) {
-      body { padding: 10px 9px calc(6px + env(safe-area-inset-bottom, 0px)); line-height: 1.3; }
-      .profile { margin-bottom: 5px; gap: 8px; }
-      .avatar-wrap, .avatar { width: 38px; height: 38px; }
-      .brand-name { font-size: 14px; }
-      .holiday-pill, .total-badge { font-size: 9px; padding: 1px 5.5px; }
-      .guide-toggle { margin-bottom: 5px; }
-      .guide-toggle summary { padding: 4px 8px; font-size: 10.5px; }
-      .links { gap: 4.5px; }
-      .card { padding: 5px 8px; border-radius: 10px; }
-      .card-top { margin-bottom: 3.5px; gap: 7px; }
-      .icon-box { width: 28px; height: 28px; font-size: 14px; }
-      .card-title { font-size: 12.5px; }
-      .badge { font-size: 8.5px; padding: 0.5px 4.5px; }
-      .handle-tag, .followers-tag { font-size: 9px; padding: 0.5px 4.5px; }
-      .actions { grid-template-columns: 1fr 74px; gap: 5px; }
-      .btn { padding: 4.8px 7px; font-size: 11px; }
-      .ad-slot { margin-top: 5px; }
-      .ad-banner { padding: 6px 8.5px; border-radius: 10px; }
-      .ad-icon { width: 28px; height: 28px; font-size: 14px; }
-      .ad-en { font-size: 12px; }
-      .ad-mm { font-size: 10.5px; }
-      .ad-cta { font-size: 10px; padding: 4.5px 7px; }
-      .ad-banner.image-mode img { max-height: 58px; }
-      .footer { margin-top: 4px; font-size: 9.5px; }
-    }
-
-    /* Tier 3: Ultra-short screens (iPhone SE / <=585px WebView height) */
-    @media (max-height: 585px) and (max-width: 559px) {
-      body { padding: 8px 8px calc(5px + env(safe-area-inset-bottom, 0px)); line-height: 1.25; }
-      .lights-bar { height: 8px; }
-      .bulb { width: 4px; height: 6px; }
-      .profile { margin-bottom: 4px; gap: 7px; }
-      .avatar-wrap, .avatar { width: 34px; height: 34px; }
-      .avatar-badge { font-size: 12px; top: -4px; right: -4px; }
-      .brand-name { font-size: 13px; }
-      .guide-toggle { margin-bottom: 4px; }
-      .guide-toggle summary { padding: 3px 8px; font-size: 10px; }
-      .links { gap: 3.5px; }
-      .card { padding: 4px 7.5px; border-radius: 9px; }
-      .card-top { margin-bottom: 2.5px; gap: 6px; }
-      .icon-box { width: 25px; height: 25px; font-size: 13px; border-radius: 7px; }
-      .card-title { font-size: 12px; }
-      .btn { padding: 4px 6px; font-size: 10.5px; border-radius: 7px; }
-      .ad-slot { margin-top: 4px; }
-      .ad-banner { padding: 5px 8px; border-radius: 9px; }
-      .ad-icon { width: 25px; height: 25px; font-size: 13px; }
-      .ad-en { font-size: 11.5px; }
-      .ad-mm { font-size: 10px; }
-      .ad-cta { font-size: 9.5px; padding: 4px 6.5px; }
-      .footer { margin-top: 3px; font-size: 9px; }
-    }
-
-    /* Narrow phones (320px-365px width) — prevent horizontal cramping */
-    @media (max-width: 365px) {
+    /* Narrow phones (320px-360px width) */
+    @media (max-width: 360px) {
       body { padding-left: 8px; padding-right: 8px; }
-      .brand-name { font-size: 13.5px; }
-      .card-title { font-size: 12.5px; }
+      .brand-name { font-size: 13px; }
+      .card-title { font-size: 12px; }
       .handle-tag, .followers-tag { font-size: 9px; padding: 0.5px 4px; }
       .actions { grid-template-columns: 1fr 70px; gap: 5px; }
-      .btn { font-size: 11px; padding-left: 6px; padding-right: 6px; }
+      .btn { font-size: 10.5px; padding: 6px; }
       .ad-en { font-size: 12px; }
       .ad-mm { font-size: 10px; }
       .ad-cta { font-size: 9.5px; padding: 5px 6.5px; }
     }
-
-    /* JS Auto-Fit Density Overrides (triggered only if Myanmar font height still overflows 1 screen) */
-    body[data-density="med"] { padding: 13px 10px calc(8px + env(safe-area-inset-bottom, 0px)); }
-    body[data-density="med"] .profile { margin-bottom: 7px; gap: 9px; }
-    body[data-density="med"] .avatar-wrap, body[data-density="med"] .avatar { width: 44px; height: 44px; }
-    body[data-density="med"] .brand-name { font-size: 15px; }
-    body[data-density="med"] .guide-toggle { margin-bottom: 7px; }
-    body[data-density="med"] .guide-toggle summary { padding: 5px 9px; font-size: 11px; }
-    body[data-density="med"] .links { gap: 6px; }
-    body[data-density="med"] .card { padding: 6.5px 9px; border-radius: 11px; }
-    body[data-density="med"] .card-top { margin-bottom: 4.5px; gap: 8px; }
-    body[data-density="med"] .icon-box { width: 32px; height: 32px; font-size: 15px; }
-    body[data-density="med"] .card-title { font-size: 13.5px; }
-    body[data-density="med"] .btn { padding: 6px 8px; font-size: 12px; }
-    body[data-density="med"] .ad-slot { margin-top: 7px; }
-    body[data-density="med"] .ad-banner { padding: 7.5px 10px; }
-    body[data-density="med"] .ad-icon { width: 32px; height: 32px; font-size: 15px; }
-    body[data-density="med"] .ad-en { font-size: 13px; }
-    body[data-density="med"] .ad-mm { font-size: 11px; }
-    body[data-density="med"] .ad-cta { font-size: 10.5px; padding: 5.5px 8px; }
-    body[data-density="med"] .footer { margin-top: 6px; font-size: 10px; }
-
-    body[data-density="sm"] { padding: 10px 9px calc(6px + env(safe-area-inset-bottom, 0px)); line-height: 1.3; }
-    body[data-density="sm"] .profile { margin-bottom: 5px; gap: 8px; }
-    body[data-density="sm"] .avatar-wrap, body[data-density="sm"] .avatar { width: 38px; height: 38px; }
-    body[data-density="sm"] .brand-name { font-size: 14px; }
-    body[data-density="sm"] .guide-toggle { margin-bottom: 5px; }
-    body[data-density="sm"] .guide-toggle summary { padding: 4px 8px; font-size: 10.5px; }
-    body[data-density="sm"] .links { gap: 4.5px; }
-    body[data-density="sm"] .card { padding: 5px 8px; border-radius: 10px; }
-    body[data-density="sm"] .card-top { margin-bottom: 3.5px; gap: 7px; }
-    body[data-density="sm"] .icon-box { width: 28px; height: 28px; font-size: 14px; }
-    body[data-density="sm"] .card-title { font-size: 12.5px; }
-    body[data-density="sm"] .handle-tag, body[data-density="sm"] .followers-tag { font-size: 9px; padding: 0.5px 4.5px; }
-    body[data-density="sm"] .btn { padding: 4.8px 7px; font-size: 11px; }
-    body[data-density="sm"] .ad-slot { margin-top: 5px; }
-    body[data-density="sm"] .ad-banner { padding: 6px 8.5px; }
-    body[data-density="sm"] .ad-icon { width: 28px; height: 28px; font-size: 14px; }
-    body[data-density="sm"] .ad-en { font-size: 12px; }
-    body[data-density="sm"] .ad-mm { font-size: 10.5px; }
-    body[data-density="sm"] .ad-cta { font-size: 10px; padding: 4.5px 7px; }
-    body[data-density="sm"] .footer { margin-top: 4px; font-size: 9.5px; }
-
-    body[data-density="xs"] { padding: 8px 8px calc(5px + env(safe-area-inset-bottom, 0px)); line-height: 1.25; }
-    body[data-density="xs"] .profile { margin-bottom: 4px; gap: 7px; }
-    body[data-density="xs"] .avatar-wrap, body[data-density="xs"] .avatar { width: 34px; height: 34px; }
-    body[data-density="xs"] .brand-name { font-size: 13px; }
-    body[data-density="xs"] .guide-toggle { margin-bottom: 4px; }
-    body[data-density="xs"] .guide-toggle summary { padding: 3px 8px; font-size: 10px; }
-    body[data-density="xs"] .links { gap: 3.5px; }
-    body[data-density="xs"] .card { padding: 4px 7.5px; border-radius: 9px; }
-    body[data-density="xs"] .card-top { margin-bottom: 2.5px; gap: 6px; }
-    body[data-density="xs"] .icon-box { width: 25px; height: 25px; font-size: 13px; }
-    body[data-density="xs"] .card-title { font-size: 12px; }
-    body[data-density="xs"] .handle-tag, body[data-density="xs"] .followers-tag { font-size: 8.5px; padding: 0.5px 4px; }
-    body[data-density="xs"] .btn { padding: 4px 6px; font-size: 10.5px; }
-    body[data-density="xs"] .ad-slot { margin-top: 4px; }
-    body[data-density="xs"] .ad-banner { padding: 5px 8px; }
-    body[data-density="xs"] .ad-icon { width: 25px; height: 25px; font-size: 13px; }
-    body[data-density="xs"] .ad-en { font-size: 11.5px; }
-    body[data-density="xs"] .ad-mm { font-size: 10px; }
-    body[data-density="xs"] .ad-cta { font-size: 9.5px; padding: 4px 6.5px; }
-    body[data-density="xs"] .footer { margin-top: 3px; font-size: 9px; }
 
     /* Spacious layout on larger screens / desktop */
     @media (min-width: 560px) {
@@ -741,50 +587,50 @@
         margin-bottom: 14px;
         gap: 10px;
       }
-      .avatar-wrap, .avatar { width: 80px; height: 80px; }
+      .avatar-wrap, .avatar { width: 78px; height: 78px; }
       .avatar-badge { font-size: 22px; top: -6px; right: -8px; }
-      .brand-name { font-size: 20px; }
+      .brand-name { font-size: 19px; }
       .header-pills { justify-content: center; margin-top: 5px; }
-      .holiday-pill, .total-badge { font-size: 12px; padding: 3px 10px; }
+      .holiday-pill, .total-badge { font-size: 11.5px; padding: 2.5px 10px; }
       .guide-toggle { margin-bottom: 12px; }
-      .guide-toggle summary { padding: 9px 14px; font-size: 13px; }
-      .links { gap: 11px; }
-      .card { padding: 13px 15px; border-radius: 15px; }
-      .card-top { gap: 12px; margin-bottom: 9px; }
-      .icon-box { width: 42px; height: 42px; font-size: 20px; border-radius: 11px; }
-      .card-title { font-size: 15.5px; }
+      .guide-toggle summary { padding: 8px 14px; font-size: 12.5px; }
+      .links { gap: 10px; }
+      .card { padding: 12px 14px; border-radius: 15px; }
+      .card-top { gap: 12px; margin-bottom: 8px; }
+      .icon-box { width: 40px; height: 40px; font-size: 19px; border-radius: 11px; }
+      .card-title { font-size: 14.5px; }
       .card-sub { display: block; }
-      .badge { font-size: 10.5px; padding: 2px 7px; }
-      .handle-tag, .followers-tag { font-size: 11.5px; padding: 2px 8px; }
-      .actions { grid-template-columns: 1fr 96px; gap: 8px; }
-      .btn { font-size: 13.5px; padding: 9px 14px; border-radius: 10px; }
-      .ad-slot { margin-top: 13px; }
-      .ad-banner { padding: 12px 15px; border-radius: 14px; }
-      .ad-icon { width: 40px; height: 40px; font-size: 20px; }
-      .ad-en { font-size: 15px; }
-      .ad-mm { font-size: 13px; }
-      .ad-cta { font-size: 12.5px; padding: 8px 12px; }
-      .ad-banner.image-mode img { max-height: 115px; }
-      .footer { margin-top: 14px; font-size: 12px; }
+      .badge { font-size: 10px; padding: 1.5px 7px; }
+      .handle-tag, .followers-tag { font-size: 11px; padding: 1.5px 7px; }
+      .actions { grid-template-columns: 1fr 94px; gap: 8px; }
+      .btn { font-size: 13px; padding: 8.5px 13px; border-radius: 10px; }
+      .ad-slot { margin-top: 12px; }
+      .ad-banner { padding: 11px 14px; border-radius: 14px; }
+      .ad-icon { width: 38px; height: 38px; font-size: 19px; }
+      .ad-en { font-size: 14.5px; }
+      .ad-mm { font-size: 12px; }
+      .ad-cta { font-size: 12px; padding: 7px 11px; }
+      .ad-banner.image-mode img { max-height: 110px; }
+      .footer { margin-top: 14px; font-size: 11.5px; }
     }
 
     /* Toast Notification */
     .toast {
       position: fixed;
       left: 50%;
-      bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+      bottom: calc(14px + env(safe-area-inset-bottom, 0px));
       transform: translateX(-50%) translateY(20px);
       background: #0d241c;
       color: #fff;
       border: 1px solid var(--gold);
-      padding: 8px 14px;
-      border-radius: 10px;
-      font-size: 12px;
-      line-height: 1.4;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 11.5px;
+      line-height: 1.55;
       text-align: center;
-      width: max-content;
-      max-width: calc(100vw - 28px);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+      width: calc(100vw - 24px);
+      max-width: 420px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.58);
       opacity: 0;
       transition: transform 0.25s ease, opacity 0.25s ease;
       z-index: 99999;
@@ -827,7 +673,7 @@
       </summary>
       <div class="guide-content">
         <p id="brandBio"></p>
-        <h3>🎁 Telegram ဝင်နည်း</h3>
+        <h3>🎁 VPN မဖွင့်ဘဲ Telegram ဝင်နည်း</h3>
         <ol>
           <li><strong>✈️ Telegram ဖွင့်ရန်</strong> ခလုတ်ကို နှိပ်ပါ (Telegram App တိုက်ရိုက်ပွင့်ပါမည်)။</li>
           <li>ဖုန်း Browser က မဖွင့်ပေးရင် <strong>📋 Copy</strong> ကို နှိပ်ပါ။</li>
@@ -979,12 +825,12 @@
 
     // Toast Notification
     let toastTimer = null;
-    function showToast(message) {
+    function showToast(message, duration = 4500) {
       const toast = document.getElementById("toast");
       toast.textContent = message;
       toast.classList.add("show");
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), duration);
     }
 
     // Clipboard Copy (TikTok WebView compatible fallback)
@@ -993,7 +839,7 @@
         const prev = btn.textContent;
         btn.textContent = "✅ Copied";
         btn.classList.add("copied");
-        showToast(`✅ ${text} ကို Copy ကူးပြီးပါပြီ — Telegram Search မှာ Paste ချရှာပါ`);
+        showToast(`✅ ${text} ကို Copy ကူးပြီးပါပြီ — Telegram Search မှာ Paste ချရှာပါ`, 3000);
         setTimeout(() => {
           btn.textContent = prev;
           btn.classList.remove("copied");
@@ -1020,13 +866,16 @@
         document.execCommand("copy");
         callback();
       } catch (e) {
-        showToast(`Telegram မှာ ${text} ဟု ရိုက်ရှာပေးပါ`);
+        showToast(`Telegram မှာ ${text} ဟု ရိုက်ရှာပေးပါ`, 3200);
       }
       document.body.removeChild(ta);
     }
 
     // Build Link Cards
     const listEl = document.getElementById("linkList");
+    const OPEN_TG_TOAST =
+      "✈️ Telegram App ကို ဖွင့်နေပါသည်... မပွင့်ပါက ညာဘက် အပေါ်ထောင့်က အစက်သုံးစက် (•••) ကို နှိပ်ပြီး Open in Browser ကို နှိပ်ပါ သို့မဟုတ် Copy နှိပ်ရှာပါ";
+
     CONFIG.links.forEach((item) => {
       const cleanUser = item.username.replace(/^@/, "").trim();
       const handle = `@${cleanUser}`;
@@ -1063,7 +912,7 @@
       `;
 
       card.querySelector(".btn-open").addEventListener("click", () => {
-        showToast("✈️ Telegram App ကို ဖွင့်နေပါသည်... မပွင့်ပါက ညာဘက်အပေါ်ထောင့်က အစက်သုံးစက် (•••) ကို နှိပ်ပြီး Open in Browser ကို နှိပ်ပါ သို့မဟုတ် Copy နှိပ်ရှာပါ");
+        showToast(OPEN_TG_TOAST, 4800);
       });
 
       const copyBtn = card.querySelector(".btn-copy");
@@ -1118,61 +967,15 @@
 
       link.addEventListener("click", () => {
         if (!isExternal && cleanContact) {
-          showToast(`📢 ကြော်ငြာဆက်သွယ်ရန် @${cleanContact} ကို Telegram မှာ ဖွင့်နေပါသည်.. မပွင့်ပါက ညာဘက်အပေါ်ထောင့်က အစက်သုံးစက် (•••) ကို နှိပ်ပြီး Open in Browser ကို နှိပ်ပါ`);
+          showToast(
+            `📢 ကြော်ငြာဆက်သွယ်ရန် @${cleanContact} ကို Telegram မှာ ဖွင့်နေပါသည်... မပွင့်ပါက ညာဘက် အပေါ်ထောင့်က အစက်သုံးစက် (•••) ကို နှိပ်ပြီး Open in Browser ကို နှိပ်ပါ`,
+            4800
+          );
         }
       });
 
       adSlot.appendChild(link);
       adSlot.style.display = "block";
-    })();
-
-    // Auto-Scale Safety Check: ensures 1-screen fit across all Myanmar font sizes & WebView heights
-    (function setupAutoFit() {
-      const guideEl = document.getElementById("guideToggle");
-      const mainEl = document.querySelector(".container");
-
-      function fitToViewport() {
-        if (window.innerWidth >= 560) {
-          document.body.removeAttribute("data-density");
-          return;
-        }
-        // Keep user's expanded guide scrollable without forcing density changes
-        if (guideEl && guideEl.open) return;
-
-        document.body.removeAttribute("data-density");
-        const vh = window.innerHeight;
-        const bodyStyle = window.getComputedStyle(document.body);
-        const padV = parseFloat(bodyStyle.paddingTop) + parseFloat(bodyStyle.paddingBottom);
-        const tiers = ["med", "sm", "xs"];
-
-        if (mainEl.offsetHeight + padV <= vh + 2) return;
-
-        for (let i = 0; i < tiers.length; i++) {
-          document.body.setAttribute("data-density", tiers[i]);
-          const cs = window.getComputedStyle(document.body);
-          const pv = parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
-          if (mainEl.offsetHeight + pv <= vh + 2) break;
-        }
-      }
-
-      let resizeTimer = null;
-      const scheduleFit = () => {
-        clearTimeout(resizeTimer);
-        resizeTimer = setTimeout(fitToViewport, 60);
-      };
-
-      requestAnimationFrame(fitToViewport);
-      window.addEventListener("load", fitToViewport);
-      window.addEventListener("resize", scheduleFit);
-      window.addEventListener("orientationchange", scheduleFit);
-      if (document.fonts && document.fonts.ready) {
-        document.fonts.ready.then(fitToViewport);
-      }
-      if (guideEl) {
-        guideEl.addEventListener("toggle", () => {
-          if (!guideEl.open) scheduleFit();
-        });
-      }
     })();
   </script>
 </body>
