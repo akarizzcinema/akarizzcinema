@@ -172,7 +172,6 @@
       flex: 1;
       min-width: 0;
     }
-    /* Generous vertical padding + line-height prevents Myanmar ascender/descender clipping */
     .brand-name {
       font-size: 15px;
       font-weight: 700;
@@ -237,6 +236,7 @@
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
       overflow: hidden;
+      transition: border-color 0.2s ease;
     }
     .guide-toggle summary {
       list-style: none;
@@ -305,6 +305,7 @@
       box-shadow:
         0 4px 14px rgba(0, 0, 0, 0.34),
         inset 0 1px 0 rgba(103, 232, 249, 0.1);
+      transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
     .card::before {
       content: "";
@@ -383,7 +384,6 @@
       flex-wrap: nowrap;
       padding-right: 14px;
     }
-    /* Safe Myanmar Typography: line-height 1.7 + vertical bleed padding avoids clipping */
     .card-title {
       font-size: 13.2px;
       font-weight: 700;
@@ -463,7 +463,7 @@
       line-height: 1.35;
     }
 
-    /* Action Buttons (Myanmar-safe line-height so descenders sit cleanly inside) */
+    /* Action Buttons */
     .actions {
       display: grid;
       grid-template-columns: 1fr 80px;
@@ -484,7 +484,7 @@
       border: none;
       font-family: inherit;
       white-space: nowrap;
-      transition: transform 0.12s ease, box-shadow 0.2s ease;
+      transition: transform 0.12s ease, box-shadow 0.2s ease, filter 0.2s ease;
     }
     .btn:active {
       transform: scale(0.97);
@@ -537,7 +537,7 @@
       box-shadow: 0 5px 16px rgba(0, 0, 0, 0.32), 0 0 12px rgba(34, 211, 238, 0.1);
       backdrop-filter: blur(8px);
       -webkit-backdrop-filter: blur(8px);
-      transition: transform 0.12s ease, border-color 0.2s ease;
+      transition: transform 0.15s ease, border-color 0.2s ease, box-shadow 0.2s ease;
     }
     .ad-banner:active {
       transform: scale(0.98);
@@ -593,7 +593,6 @@
       text-overflow: ellipsis;
       line-height: 1.3;
     }
-    /* Safe Myanmar Typography for Ad Subtitle */
     .ad-mm {
       font-size: 12px;
       font-weight: 700;
@@ -666,39 +665,244 @@
       .ad-cta { font-size: 10px; padding: 3.5px 6.5px; }
     }
 
-    /* Spacious layout on larger screens / desktop */
-    @media (min-width: 560px) {
-      body { padding: 28px 16px 36px; }
-      .profile {
-        flex-direction: column;
-        text-align: center;
-        margin-bottom: 14px;
-        gap: 10px;
+    /* =========================================================================
+       💻 TABLET & DESKTOP WIDESCREEN LAYOUT (700px+ — Symmetrical 1 + 2 + 2 HUD Grid)
+       Mobile (<700px) stays untouched in its crisp vertical stack above.
+       ========================================================================= */
+    @media (min-width: 700px) {
+      body {
+        align-items: center;
+        padding: 32px 24px 40px;
       }
-      .avatar-wrap, .avatar { width: 80px; height: 80px; }
-      .brand-name { font-size: 19px; }
-      .header-pills { justify-content: center; margin-top: 5px; }
-      .sci-pill, .total-badge { font-size: 11.5px; padding: 3px 10px; }
-      .guide-toggle { margin-bottom: 12px; }
-      .guide-toggle summary { padding: 7px 14px; font-size: 13px; }
-      .links { gap: 10px; }
-      .card { padding: 11px 14px; border-radius: 15px; }
-      .card-top { gap: 12px; margin-bottom: 8px; }
-      .icon-box { width: 42px; height: 42px; font-size: 19px; border-radius: 11px; }
-      .card-title { font-size: 15px; }
-      .card-sub { display: block; }
-      .badge { font-size: 10px; padding: 2px 7px; }
-      .handle-tag, .followers-tag { font-size: 11px; padding: 1.5px 7px; }
-      .actions { grid-template-columns: 1fr 96px; gap: 8px; }
-      .btn { font-size: 13.5px; padding: 6.5px 14px; border-radius: 10px; }
-      .ad-slot { margin-top: 12px; }
-      .ad-banner { padding: 10px 14px; border-radius: 14px; }
-      .ad-icon { width: 40px; height: 40px; font-size: 19px; }
-      .ad-en { font-size: 14.5px; }
-      .ad-mm { font-size: 13px; }
-      .ad-cta { font-size: 12.5px; padding: 6px 12px; }
-      .ad-banner.image-mode img { max-height: 110px; }
-      .footer { margin-top: 14px; font-size: 11.5px; }
+      .sci-grid {
+        background-size: 44px 44px;
+      }
+      .top-beam {
+        height: 3px;
+      }
+      .container {
+        max-width: 860px;
+        background: rgba(6, 13, 30, 0.55);
+        border: 1px solid rgba(34, 211, 238, 0.2);
+        border-radius: 24px;
+        padding: 28px 28px 22px;
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        box-shadow:
+          0 24px 60px rgba(0, 0, 0, 0.55),
+          inset 0 1px 0 rgba(103, 232, 249, 0.12);
+      }
+
+      /* Balanced Horizontal Hero Header on Desktop */
+      .profile {
+        gap: 18px;
+        margin-bottom: 18px;
+        padding: 0 4px 16px;
+        border-bottom: 1px solid rgba(34, 211, 238, 0.16);
+      }
+      .avatar-wrap, .avatar {
+        width: 76px;
+        height: 76px;
+        font-size: 32px;
+      }
+      .avatar-ring {
+        inset: -4px;
+        border-width: 2px;
+      }
+      .status-dot {
+        width: 14px;
+        height: 14px;
+        bottom: 2px;
+        right: 2px;
+      }
+      .brand-name {
+        font-size: 24px;
+        line-height: 1.65;
+      }
+      .header-pills {
+        margin-top: 6px;
+        gap: 8px;
+      }
+      .sci-pill, .total-badge {
+        font-size: 12px;
+        padding: 4px 12px;
+      }
+
+      /* Guide Bar */
+      .guide-toggle {
+        margin-bottom: 16px;
+        border-radius: 14px;
+      }
+      .guide-toggle summary {
+        padding: 8px 16px;
+        font-size: 14px;
+      }
+      .guide-content {
+        padding: 12px 16px 14px;
+        font-size: 13.5px;
+      }
+      .guide-content h3 {
+        font-size: 13.5px;
+      }
+
+      /* 2-Column Symmetrical Grid: Featured Guide spans full width, 4 Channels form 2x2 */
+      .links {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 15px 16px;
+        border-radius: 16px;
+      }
+      .card.featured {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 16px 20px;
+      }
+      .card.featured .card-top {
+        margin-bottom: 0;
+        flex: 1;
+        min-width: 0;
+      }
+      .card.featured .actions {
+        width: 310px;
+        flex-shrink: 0;
+        grid-template-columns: 1fr 104px;
+      }
+      .card.featured::after {
+        top: 8px;
+        right: 11px;
+        font-size: 13px;
+      }
+
+      .card-top {
+        gap: 13px;
+        margin-bottom: 12px;
+      }
+      .icon-box {
+        width: 46px;
+        height: 46px;
+        font-size: 22px;
+        border-radius: 12px;
+      }
+      .card-title {
+        font-size: 16px;
+      }
+      .card-sub {
+        display: block;
+        font-size: 13px;
+        margin-top: 2px;
+      }
+      .badge {
+        font-size: 10.5px;
+        padding: 2px 8px;
+      }
+      .meta-row {
+        margin-top: 5px;
+        gap: 6px;
+      }
+      .handle-tag, .followers-tag {
+        font-size: 11.5px;
+        padding: 2px 8px;
+        border-radius: 6px;
+      }
+
+      .actions {
+        grid-template-columns: 1fr 102px;
+        gap: 9px;
+      }
+      .btn {
+        font-size: 13.5px;
+        padding: 7px 14px;
+        border-radius: 10px;
+      }
+
+      /* Full-Width Prominent Ad Banner */
+      .ad-slot {
+        margin-top: 16px;
+      }
+      .ad-banner {
+        padding: 14px 20px;
+        border-radius: 16px;
+        gap: 16px;
+      }
+      .ad-left {
+        gap: 14px;
+      }
+      .ad-icon {
+        width: 46px;
+        height: 46px;
+        font-size: 22px;
+        border-radius: 12px;
+      }
+      .ad-tag {
+        font-size: 10px;
+        padding: 2px 7px;
+      }
+      .ad-en {
+        font-size: 16px;
+      }
+      .ad-mm {
+        font-size: 14px;
+      }
+      .ad-cta {
+        font-size: 13.5px;
+        padding: 7px 16px;
+        border-radius: 10px;
+      }
+      .ad-banner.image-mode img {
+        max-height: 125px;
+      }
+
+      .footer {
+        margin-top: 18px;
+        font-size: 12px;
+      }
+      .toast {
+        font-size: 13.5px;
+        padding: 12px 18px;
+        max-width: 520px;
+      }
+    }
+
+    /* Desktop Mouse Hover Effects */
+    @media (hover: hover) {
+      .guide-toggle:hover {
+        border-color: rgba(34, 211, 238, 0.62);
+      }
+      .card:hover {
+        transform: translateY(-2px);
+        border-color: rgba(34, 211, 238, 0.65);
+        box-shadow:
+          0 10px 26px rgba(0, 0, 0, 0.42),
+          0 0 18px rgba(34, 211, 238, 0.16);
+      }
+      .card.adult-card:hover {
+        border-color: rgba(244, 63, 94, 0.72);
+        box-shadow:
+          0 10px 26px rgba(0, 0, 0, 0.42),
+          0 0 18px rgba(244, 63, 94, 0.18);
+      }
+      .btn-open:hover {
+        filter: brightness(1.1);
+        box-shadow: 0 5px 18px rgba(34, 211, 238, 0.4);
+      }
+      .btn-copy:hover {
+        background: rgba(148, 163, 184, 0.22);
+        border-color: rgba(34, 211, 238, 0.5);
+      }
+      .ad-banner:hover {
+        transform: translateY(-2px);
+        border-color: var(--cyan-bright);
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.42), 0 0 20px rgba(34, 211, 238, 0.22);
+      }
     }
 
     /* Sci-Fi Toast Notification */
